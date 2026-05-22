@@ -1,0 +1,32 @@
+.celeste{
+    background-color: #66faff;
+}
+
+.gris{
+    background-color: #808080;
+}
+
+
+.morado{
+    background-color: #c000ff;
+}
+
+
+.borde{
+    border: 4px solid blue;
+   /* Los bordes puedes ser:
+​solid: Una línea única, continua y sólida. Es el estándar.
+​dashed: Una línea formada por guiones o segmentos rectangulares.
+​dotted: Una línea formada por puntos redondos.
+​double: Dos líneas sólidas paralelas.
+​groove: El borde parece estar "tallado" o hundido en la página.
+​ridge: El efecto contrario; el borde parece sobresalir (como una moldura).
+​inset: Hace que el elemento parezca presionado hacia adentro.
+​outset: Hace que el elemento parezca resaltar hacia afuera.
+​Para que se note, el grosor (border-width) debe ser de al menos 3px.
+Si se quiere aplicar varios bordes en uno border-style: dotted solid dashed...
+CSS sigue el orden de las manecillas del reloj (arriba, derecha, abajo, izquierda) */
+}
+
+
+

@@ -1,0 +1,101 @@
+
+p{
+    color: #B200B9; 
+}/*Selecto clase*/
+
+
+
+.fondo{
+    background-color: #B200B9;
+}/*Selecto clase*/
+
+
+
+#centrar-texto{
+    text-align: center;
+}
+
+
+
+*{
+    font-style: italic;
+}
+
+
+p span{ 
+    background-color: black;
+color: #ffffff;
+}
+
+h3,small{
+    color:#07DACF;
+    background-color:#979797;
+}
+
+div>span{
+    color: black;
+    background-color: #b200b9;
+}
+
+
+a:active{
+    background-color: #0C00FF;
+}
+
+
+a:link{
+    color: #FF0000;
+}
+
+a:visited{
+    color: #505050;
+
+}
+
+
+a:hover{
+    color: #00FF06;
+}
+
+
+#p1::before{
+    content: 'A - CONTENIDO ANTES DEL PARRAFO- ';
+    color: #FF0000;
+}
+
+
+#p1::after{
+    content: ' - CONTENIDO DESPUES DEL PARRAFO - ';
+    color: #00FF06;
+}
+
+#p1::first-letter{
+    color: black;
+}
+
+
+#p1:first-line{
+    color: #0C00FF;
+ } /*Color en la primera linea del contenido del selector */
+
+
+ #p1::selection{
+    color: #ffffff;
+    background-color: #8D00B6;
+
+ }/* Cambios en la seleccion hecha en el selector */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

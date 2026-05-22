@@ -1,0 +1,26 @@
+/*Estilo del Primer Div*/
+.caja {
+    /*Emmet*/
+    /*bgc#15ab86+c#fff+ff:Arial+p20+taj+*/
+    background-color: #15ab86;
+    color: #fff;
+    font-family: Arial;
+    padding: 20px;
+    text-align: justify;
+    border: solid 5px #000;
+}
+    .row {
+    /*Emmet*/
+    /*bg#739ef2*/
+    background: rgb(154, 184, 255);
+}
+
+.columna-propia {
+    /*Emmet*/
+    /*bg#000+c#FFF+bd3-s-gray+ta:c*/
+    background: black;
+    color: white;
+    border: 3px solid grey;
+    padding: 10px;
+    text-align: center;
+}

@@ -1,0 +1,39 @@
+.fondo-imagen{
+    background-image: url("../Imagenes/viejito.jpg");
+     height: 768px; /*indicamos altura */
+     width: 100%;
+     background-position: center;
+     background-size: contain;
+}
+
+
+#p2{
+    color: #abff0f;
+}
+
+
+p{
+    text-indent: 30%;    /*Desplazamiento de la primera linea del texto  */
+    text-align: justify;  /* Aliniacion horizontal del texto - valores*/
+    text-decoration: none; /* efectos de subrayada, tachada- valores;none*/
+
+    letter-spacing: 0px; /* Espacio entre caracteres*/
+    word-spacing: 20px; /* Espacio entre palabras*/
+    text-transform: capitalize;/*Transformacion de texto- valores; capitalize, uppercase, lowercase,*/
+    line-height: 30px; /* Tamaño del espacio entre lineas*/
+    vertical-align: middle; /*Alineacion vertical - valores; top. middle, bottom*/
+}
+
+
+.fuente-arial{
+    font-family: arial, helvetica, sans-serif; /*Familia de fuente*/
+    font-style: oblique; /*Estilo de fuente- valores; normal,italic,oblique*/
+    font-variant: small-caps; /*Convierte el texto en mayusculas, ocupando el espacio del texto en minusculas*/
+    font-weight: normal; /*Anchura de los caracteres- valores:normal, 100, 200, 300, 400, 500, 600, 700, 800, 900*/ 
+    font-size: large; /*Tamaño de la fuente- valores: xx-small, x-small,small,medium,large,x-large,xx-large,larger,smaller,longitud,porcentaje*/
+}
+
+
+
+
+

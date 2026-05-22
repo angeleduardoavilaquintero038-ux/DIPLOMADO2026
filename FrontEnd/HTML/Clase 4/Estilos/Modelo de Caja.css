@@ -1,0 +1,49 @@
+.celeste{
+
+    
+    background-color: #66faff;
+    
+    height: 100px;
+    width: 100px;
+    margin-right: 600px;
+    margin-left: 600px;
+}
+
+.gris{
+    background-color: #808080;
+
+    height: 100px;
+    width:300px;
+    margin-right: 600px;
+    margin-left: 500px;
+}
+
+
+.morado{
+    background-color: #c000ff;
+
+    height: 100px;
+    width: 600px;
+
+    margin-left: 350px;
+    margin-right:100px ;
+    margin-top: -20px;
+}
+
+
+
+.negro{
+    color: #ffffff;
+    background-color: #000;
+     height: 150px;
+    width: 800px;
+
+    margin-left:250px ;
+    margin-top: 30px;
+
+    
+}
+
+.borde{
+     border: 4px solid blue;
+}
